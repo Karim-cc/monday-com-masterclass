@@ -1,0 +1,323 @@
+# Ressources Complètes pour Développer des Applications CRM monday.com
+## Guide d'Apprentissage - Du Débutant à l'Avancé
+
+---
+
+## 🟢 NIVEAU DÉBUTANT - Fondamentaux du CRM
+
+### 1. Introduction au CRM monday.com pour Développeurs
+**Durée:** 14 minutes  
+**Type:** Vidéo YouTube  
+**Lien:** https://www.youtube.com/watch?v=2uYCzXhs2t0
+
+**Description:** Vue d'ensemble complète du CRM monday pour les app developers. Découvre la structure du CRM, les caractéristiques uniques (emails & activities timeline), et comment intégrer ton app avec le CRM.
+
+**Ce que tu apprendras:**
+- Structure du CRM (leads, deals, accounts, contacts)
+- Caractéristiques des vues (board view, dashboard widgets, object view)
+- Accès aux données via GraphQL API
+- Exemples pratiques d'intégration
+
+---
+
+### 2. Tutorial Complet CRM 2025
+**Durée:** 43 minutes  
+**Type:** Vidéo YouTube  
+**Lien:** https://www.youtube.com/watch?v=2FI0vkcjB-E
+
+**Description:** Tutorial exhaustif avec une experte certifiée. Couvre toutes les fonctionnalités du CRM, automations, email sequences et dashboards.
+
+**Chapitres (timestamps):**
+- 1:01 – Structure du CRM
+- 6:15 – Fonctionnalités des boards
+- 11:26 – Formulaires et collecte de leads
+- 17:07 – Hub de communication (Emails & Activities)
+- 22:16 – Automations & AI
+- 30:42 – Fonctionnalités avancées
+- 39:38 – Dashboards de ventes
+
+---
+
+### 3. Guide Complet du CRM monday.com 2025
+**Type:** Article Blog  
+**Lien:** https://addtocrm.com/how-to-use-crm/monday-crm
+
+**Description:** Guide texte complet pour comprendre l'utilisation du CRM monday.com. Parfait pour consolider tes connaissances après les vidéos.
+
+---
+
+### 4. À Propos du CRM monday.com
+**Type:** Page Officielle  
+**Lien:** https://monday.com/crm
+
+**Description:** Présentation officielle de monday CRM. Découvre les fonctionnalités principales et les cas d'usage.
+
+---
+
+## 🟡 NIVEAU INTERMÉDIAIRE - API & GraphQL
+
+### 5. API GraphQL - Démarrage Rapide (5 minutes)
+**Durée:** 5 minutes  
+**Type:** Vidéo YouTube  
+**Lien:** https://www.youtube.com/watch?v=oSDegxHokLo
+
+**Description:** Introduction ultra-rapide à l'API GraphQL. Apprends à accéder à l'API Playground et faire ta première requête en 5 minutes.
+
+**Ce que tu apprendras:**
+- Accès au API Playground
+- Structure des requêtes GraphQL
+- Authentification avec API Token
+- Première query simple
+
+---
+
+### 6. Maîtrise GraphQL en 15 minutes
+**Durée:** 15 minutes  
+**Type:** Vidéo YouTube  
+**Lien:** https://www.youtube.com/watch?v=uFSPSfVID1g
+
+**Description:** Deep dive dans les queries GraphQL les plus courantes. Apprends à construire des requêtes pour récupérer et modifier les données du CRM.
+
+**Ce que tu apprendras:**
+- Queries GraphQL avancées
+- Structure des requêtes complexes
+- Récupération et filtrage de données
+- Mutations pour modifier les données
+
+---
+
+### 7. Intégration API Monday CRM - Guide Complet
+**Type:** Article Blog  
+**Lien:** https://www.clarify.ai/blog/integrating-monday-crm-api-a-comprehensive-guide
+
+**Description:** Guide exhaustif sur l'intégration de l'API monday CRM. Couvre l'authentification, les endpoints principaux, et les bonnes pratiques de sécurité.
+
+**Points clés:**
+- API RESTful en JSON
+- Authentification OAuth 2.0 ou API key
+- Endpoints principaux (boards, items, columns)
+- Exemples de code pratiques
+- Bonnes pratiques de sécurité
+
+---
+
+### 8. Tutorial API Quickstart - PHP
+**Type:** Article Support Officiel  
+**Lien:** https://support.monday.com/hc/en-us/articles/360013465659-API-Quickstart-Tutorial-PHP
+
+**Description:** Guide pas à pas pour démarrer avec l'API monday. Bien que basé sur PHP, les concepts sont applicables à JavaScript/TypeScript.
+
+---
+
+### 9. Monday.com Integrations - Guide Complet
+**Type:** Article Blog  
+**Lien:** https://www.subscriptionflow.com/2024/07/monday-com-integrations-a-comprehensive-guide/
+
+**Description:** Vue d'ensemble des intégrations possibles avec monday.com. Explore les différentes approches d'intégration et les patterns courants.
+
+---
+
+### 10. Intégrations CRM Messaging et monday.com
+**Type:** Plateforme Make  
+**Lien:** https://www.make.com/en/integrations/crm-messaging/monday
+
+**Description:** Exemple d'intégration entre un système de messaging CRM et monday.com via la plateforme Make (Zapier alternative).
+
+---
+
+## 🔴 NIVEAU AVANCÉ - Développement d'Apps
+
+### 11. monday code - Tutorial Développement d'Apps
+**Durée:** 34 minutes  
+**Type:** Vidéo YouTube  
+**Lien:** https://www.youtube.com/watch?v=tXAKtabsXqM
+
+**Description:** Comment déployer et gérer tes apps avec monday code. Couvre l'installation du CLI, le workflow de développement, et la gestion des logs.
+
+**Ce que tu apprendras:**
+- Installation et configuration du CLI
+- Workflow de développement local
+- Variables d'environnement
+- Déploiement des apps
+- Gestion des logs et debugging
+
+---
+
+### 12. monday Apps Framework - Guide Complet du Builder
+**Type:** Webinar Vidéo  
+**Lien:** https://www.youtube.com/watch?v=lu_0Ize4hm0
+
+**Description:** Webinar complet sur la construction d'outils natifs monday.com. Couvre l'authentification, les vues personnalisées, et l'intégration avec le CRM.
+
+**Sujets couverts:**
+- Construction d'outils natifs
+- Gestion des apps
+- Authentication sans API key
+- Board views et dashboard widgets
+- Intégrations et automations
+
+---
+
+### 13. Documentation Officielle - Apps Framework
+**Type:** Documentation Officielle  
+**Lien:** https://developer.monday.com/apps
+
+**Description:** Documentation officielle complète du framework d'apps monday.com. Point de départ pour le développement professionnel d'apps.
+
+**Sections principales:**
+- Setup et configuration
+- Architecture des apps
+- Building blocks et composants
+- Gestion des données
+- Best practices
+
+---
+
+### 14. Référence Complète API GraphQL
+**Type:** Documentation Officielle  
+**Lien:** https://developer.monday.com/api-reference/
+
+**Description:** Référence complète de l'API GraphQL monday.com. Utilisée comme ressource de consultation pendant le développement.
+
+**Contient:**
+- Toutes les queries disponibles
+- Toutes les mutations
+- Types de données
+- Exemples de chaque endpoint
+
+---
+
+### 15. Guide d'Authentification API
+**Type:** Documentation Officielle  
+**Lien:** https://developer.monday.com/api-reference/docs/authentication
+
+**Description:** Documentation détaillée sur les différentes méthodes d'authentification avec l'API monday.com (API Key, OAuth 2.0, etc.).
+
+---
+
+### 16. Documentation et Support - Apps Framework
+**Type:** Documentation Officielle  
+**Lien:** https://developer.monday.com/apps/docs/documentation-and-support
+
+**Description:** Guide complet des meilleures pratiques et ressources de support pour les développeurs d'apps monday.com.
+
+---
+
+### 17. Playlist Complète - Monday Developer Tutorials
+**Type:** Playlist YouTube  
+**Lien:** https://www.youtube.com/playlist?list=PLQUjxh812CQlEgUQY71G6TANxWbxxbWI9
+
+**Description:** Collection complète de tutoriels pour développeurs monday.com. À explorer progressivement selon tes besoins spécifiques.
+
+---
+
+### 18. Question Communautaire - Accès API CRM Sales
+**Type:** Fil de Discussion Communauté  
+**Lien:** https://community.monday.com/t/does-the-sales-crm-have-an-api/41871
+
+**Description:** Discussion communautaire sur l'accès API du CRM Sales. Utile pour comprendre les limitations et possibilités.
+
+---
+
+## 🎓 CERTIFICATIONS & PROGRAMMES
+
+### 19. Obtenir une Certification monday.com
+**Type:** Page Support Officiel  
+**Lien:** https://support.monday.com/hc/en-us/articles/18394717181714-Get-certified-by-monday-com
+
+**Description:** Guide pour obtenir tes certifications monday.com. Trois options disponibles:
+
+**Options de certification:**
+1. **API Certification** - $549 (~15 heures)
+   - Construction d'apps sur l'API monday.com
+   - Introduction à GraphQL
+   - Queries et mutations avancées
+
+2. **Sales CRM Certification** - $199 (~9 heures)
+   - Maîtrise des workflows CRM
+   - Gestion leads et deals
+   - Personnalisation du pipeline de vente
+
+3. **Work Management Core** - $399 (~8 heures)
+   - Fondamentaux de monday.com
+   - Gestion de projets et workflows
+
+---
+
+### 20. Certifications monday.com via Tella Academy
+**Type:** Plateforme Certification Tierce  
+**Lien:** https://www.tella.com/certification/monday
+
+**Description:** Plateforme alternative pour suivre les certifications monday.com avec suivi de progression et portfolio.
+
+---
+
+### 21. Programme Partenaire Developer
+**Type:** Page Partenaires Officiel  
+**Lien:** https://partners.monday.com/roles/developer/
+
+**Description:** Rejoins le programme officiel des développeurs partenaires monday.com. Accès à du support dédié, de la formation, et des opportunités commerciales.
+
+**Bénéfices:**
+- Accès au Partner Academy
+- Compte de test gratuit et illimité
+- Onboarding guidé (2-4 semaines)
+- Support prioritaire
+- Opportunités de revenu
+
+---
+
+### 22. Formations LinkedIn Learning - Monday.com
+**Type:** Plateforme Formation  
+**Lien:** https://www.linkedin.com/learning/topics/monday-com
+
+**Description:** Cours structurés sur LinkedIn Learning couvrant différents aspects de monday.com. Format vidéo professionnel avec certification.
+
+---
+
+## 📋 RÉSUMÉ - PLAN D'APPRENTISSAGE RECOMMANDÉ
+
+### Phase 1 : Fondamentaux (Semaine 1)
+1. Regarder: Introduction au CRM pour app developers (14 min)
+2. Regarder: Tutorial CRM 2025 complet (43 min)
+3. Lire: Guide complet du CRM (article)
+4. Action: Créer un compte développeur
+
+### Phase 2 : API & GraphQL (Semaine 2)
+1. Regarder: API GraphQL - 5 minutes (5 min)
+2. Regarder: Maîtrise GraphQL - 15 minutes (15 min)
+3. Action: Tester dans l'API Playground
+4. Lire: Guide d'intégration API
+
+### Phase 3 : Développement d'Apps (Semaine 3-4)
+1. Regarder: monday code - App development (34 min)
+2. Regarder: Apps Framework builder's guide (webinar)
+3. Consulter: Documentation officielle Apps Framework
+4. Action: Créer première app simple
+
+### Phase 4 : Maîtrise & Certification (Semaine 5-8)
+1. Consulter régulièrement: Référence API GraphQL
+2. Explorer: Playlist complète des tutoriels
+3. Rejoindre: Programme Partenaire Developer
+4. Préparer: Certification API ($549)
+
+---
+
+## 🔗 RESSOURCES SUPPLÉMENTAIRES RAPIDEMENT ACCESSIBLES
+
+**Accès Direct depuis ton Compte monday.com:**
+- API Playground: Avatar → Developers → API Playground
+- Documentation: developer.monday.com
+- Support Community: community.monday.com
+
+**Compétences Requises (Déjà maîtrisées par toi):**
+- JavaScript/TypeScript ✅
+- GraphQL (tu l'apprendras) ✅
+- Git & GitHub ✅
+- REST APIs (transfert facile vers GraphQL) ✅
+
+---
+
+**Dernière mise à jour:** November 2025  
+**Statut:** Ressources validées et à jour  
+**Total Resources:** 22 ressources + 1 playlist complete
